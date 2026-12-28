@@ -19,8 +19,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?color_snake=#191816&color_dots=#ece7db,#f0c9b8,#e09a7d,#c9663f,#b0421f
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#f5f2eb&color_dots=#21262d,#5c2a19,#8a3a1f,#b0421f,#e07a52
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
@@ -32,5 +32,5 @@ jobs:
           publish_dir: dist
           force_orphan: true
           commit_message: "chore(snake): update contribution grid snake animation"
-          user_name: "github-actions[bot]"
-          user_email: "41898282+github-actions[bot]@users.noreply.github.com"
+          user_name: "Gokul Senthilkumar"
+          user_email: "162008055+gokulsenthilkumar3@users.noreply.github.com"
